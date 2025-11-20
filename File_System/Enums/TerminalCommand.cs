@@ -6,5 +6,6 @@ public enum TerminalCommand
     LS,
     TOUCH,
     MKDIR,
-    CAT
+    CAT,
+    VIM
 }

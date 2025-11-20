@@ -18,5 +18,10 @@ public class File : IDirectoryObjects
 	{
 		return _content;
 	}
+
+    public void SetContent(string content)
+    {
+        _content = content;
+    }
 }
 

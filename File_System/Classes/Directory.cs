@@ -106,4 +106,16 @@ public class Directory : IDirectoryObjects
 	{
 		return !(searchList.FirstOrDefault(x => x._name == name) == null);
 	}
+
+    public Directory? GetChildDirectory(string name)
+    {
+        return _childrenDirectories.FirstOrDefault(d => d._name == name);
+    }
+
+    public File? GetFile(string name)
+    {
+        return _childrenFiles.FirstOrDefault(f => f._name == name);
+    }
+
+    public Directory? Parent => _parent;
 }
